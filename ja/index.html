@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>X1 by FSR. - コマンド</title>
-  <meta name="description" content="X1はマリオカートプレイヤー向けのDiscordアプリです。MKCentral Loungeのデータから、ランキング、パートナー、ライバル、チーム、Tier別成績、連勝・連敗、プレイ時間帯を表示します。">
+  <meta name="description" content="X1はマリオカートプレイヤー向けのDiscordアプリです。MKCentral Loungeのデータから、ルームの予想結果、成績、パートナー、Tier別成績、最高得点、ライバル、チーム、ランキングを英語と日本語で表示します。">
   <meta name="theme-color" content="#16171d">
   <meta property="og:type" content="website">
   <meta property="og:title" content="X1 by FSR. - コマンド">
-  <meta property="og:description" content="X1はマリオカートプレイヤー向けのDiscordアプリです。MKCentral Loungeのデータから、ランキング、パートナー、ライバル、チーム、Tier別成績、連勝・連敗、プレイ時間帯を表示します。">
-  <meta property="og:image" content="https://enhasskill.github.io/x1/assets/x1_icon.png">
+  <meta property="og:description" content="X1はマリオカートプレイヤー向けのDiscordアプリです。MKCentral Loungeのデータから、ルームの予想結果、成績、パートナー、Tier別成績、最高得点、ライバル、チーム、ランキングを英語と日本語で表示します。">
+  <meta property="og:image" content="https://enhasskill.github.io/x1/assets/banner.png">
   <meta property="og:url" content="https://enhasskill.github.io/x1/ja/">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" hreflang="en" href="https://enhasskill.github.io/x1/"><link rel="alternate" hreflang="ja" href="https://enhasskill.github.io/x1/ja/">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="stylesheet" href="../style.css">
@@ -30,277 +30,168 @@
   <div class="layout">
     <aside class="side" aria-label="コマンド">
       <label class="search"><span class="sr">コマンドを検索</span><input id="q" type="search" placeholder="コマンドを検索  ( / )" autocomplete="off"></label>
-      <nav><h2>プレイヤー</h2><a href="#/stats" data-nav="stats" data-search="stats a player&#x27;s stats card and mmr graph プレイヤーの統計カードとmmrグラフ mk8dx mkworld 12p game player season all_time last tier format against teammate"><b>/stats</b><small>プレイヤーの統計カードとMMRグラフ</small></a><a href="#/compare" data-nav="compare" data-search="compare two players side by side 2人のプレイヤーを並べて比較 mk8dx mkworld 12p game player1 player2 season all_time last tier format"><b>/compare</b><small>2人のプレイヤーを並べて比較</small></a><a href="#/partners" data-nav="partners" data-search="partners who a player scores best with プレイヤーが最も噛み合うパートナー mk8dx mkworld 12p game player season all_time min_tables order tier format"><b>/partners</b><small>プレイヤーが最も噛み合うパートナー</small></a><a href="#/rivals" data-nav="rivals" data-search="rivals who a player faces most, and how it goes よく当たる相手と、その相手との成績 mk8dx game player season all_time min_tables tier format"><b>/rivals</b><small>よく当たる相手と、その相手との成績</small></a><a href="#/tiers" data-nav="tiers" data-search="tiers results in each tier tier別の成績 mk8dx mkworld 24p game player season all_time format"><b>/tiers</b><small>Tier別の成績</small></a><a href="#/streak" data-nav="streak" data-search="streak streaks and recent mmr 連勝・連敗と最近のmmr mk8dx game player season"><b>/streak</b><small>連勝・連敗と最近のMMR</small></a><a href="#/when" data-nav="when" data-search="when when a player usually plays プレイヤーがよくプレイする時間帯 mk8dx game player season all_time timezone"><b>/when</b><small>プレイヤーがよくプレイする時間帯</small></a><h2>Lounge</h2><a href="#/leaderboard" data-nav="leaderboard" data-search="leaderboard the lounge leaderboard loungeランキング mk8dx mkworld 12p mkworld 24p game season country search limit page"><b>/leaderboard</b><small>Loungeランキング</small></a><a href="#/calctable" data-nav="calctable" data-search="calctable the mmr change of a table tableの予想mmr変動 mk8dx mkworld 12p mkworld 24p table"><b>/calctable</b><small>Tableの予想MMR変動</small></a><a href="#/calcroom" data-nav="calcroom" data-search="calcroom what each place gives in a live room 進行中のルームの順位別の予想結果 mk8dx mkworld 24p mode room team"><b>/calcroom</b><small>進行中のルームの順位別の予想結果</small></a><h2>チームとボット</h2><a href="#/clan" data-nav="clan" data-search="clan a team from the mkcentral registry mkcentralのチーム mk8dx mkworld game name"><b>/clan</b><small>MKCentralのチーム</small></a><a href="#/lang" data-nav="lang" data-search="lang english or japanese 英語または日本語 mk8dx language"><b>/lang</b><small>英語または日本語</small></a><a href="#/help" data-nav="help" data-search="help every command and its settings すべてのコマンドと設定 mk8dx "><b>/help</b><small>すべてのコマンドと設定</small></a></nav>
+      <nav><h2>プレイヤー</h2><a href="#/stats" data-nav="stats" data-search="stats a player&#x27;s stats card and mmr graph プレイヤーの統計カードとmmrグラフ mk8dx mkworld 12p game search season last tier format against teammate"><b>/stats</b><small>プレイヤーの統計カードとMMRグラフ</small></a><a href="#/compare" data-nav="compare" data-search="compare two players side by side 2人のプレイヤーを並べて比較 mk8dx mkworld 12p game player1 player2 season last tier format"><b>/compare</b><small>2人のプレイヤーを並べて比較</small></a><a href="#/partners" data-nav="partners" data-search="partners who a player scores best with プレイヤーが最も噛み合うパートナー mk8dx mkworld 12p game search season min_tables sort tier format"><b>/partners</b><small>プレイヤーが最も噛み合うパートナー</small></a><a href="#/rivals" data-nav="rivals" data-search="rivals who a player faces most, and how it goes よく当たる相手と、その相手との成績 mk8dx game search season min_events sort limit"><b>/rivals</b><small>よく当たる相手と、その相手との成績</small></a><a href="#/tiers" data-nav="tiers" data-search="tiers results in each tier tier別の成績 mk8dx mkworld 24p game search season format last"><b>/tiers</b><small>Tier別の成績</small></a><a href="#/topscores" data-nav="topscores" data-search="topscores a player&#x27;s best scores, records in yellow 最高得点（記録は黄色） mk8dx game search season count tier format"><b>/topscores</b><small>最高得点（記録は黄色）</small></a><a href="#/streak" data-nav="streak" data-search="streak streaks and recent mmr 連勝・連敗と最近のmmr mk8dx game search season"><b>/streak</b><small>連勝・連敗と最近のMMR</small></a><a href="#/when" data-nav="when" data-search="when when a player usually plays プレイヤーがよくプレイする時間帯 mk8dx game search season timezone"><b>/when</b><small>プレイヤーがよくプレイする時間帯</small></a><h2>Lounge</h2><a href="#/leaderboard" data-nav="leaderboard" data-search="leaderboard the lounge leaderboard loungeランキング mk8dx mkworld 12p mkworld 24p game season country search limit page"><b>/leaderboard</b><small>Loungeランキング</small></a><a href="#/calctable" data-nav="calctable" data-search="calctable the mmr change of a table tableの予想mmr変動 mk8dx mkworld 12p mkworld 24p table"><b>/calctable</b><small>Tableの予想MMR変動</small></a><a href="#/calcroom" data-nav="calcroom" data-search="calcroom what each place gives in a live room 進行中のルームの順位別の予想結果 mk8dx mkworld 24p mode room team"><b>/calcroom</b><small>進行中のルームの順位別の予想結果</small></a><a href="#/namehistory" data-nav="namehistory" data-search="namehistory who had a lounge name, and if it is free lounge名の過去の持ち主と、空いているか mk8dx name"><b>/namehistory</b><small>Lounge名の過去の持ち主と、空いているか</small></a><h2>チームとボット</h2><a href="#/clan" data-nav="clan" data-search="clan a team from the mkcentral registry mkcentralのチーム mk8dx mkworld game name"><b>/clan</b><small>MKCentralのチーム</small></a><a href="#/lang" data-nav="lang" data-search="lang english or japanese 英語または日本語 mk8dx language"><b>/lang</b><small>英語または日本語</small></a><a href="#/help" data-nav="help" data-search="help every command and its settings すべてのコマンドと設定 mk8dx "><b>/help</b><small>すべてのコマンドと設定</small></a></nav>
       <p class="none" id="none" hidden>一致するコマンドがありません。</p>
     </aside>
     <main class="main" id="main">
       <section id="overview">
+        <img class="hero" src="../assets/banner.png" alt="" width="960" height="384">
         <h1 class="page-title">コマンド</h1>
         <p class="lead">MKCentral Loungeのデータをもとに、X1がマリオカートのプレイヤー向けにできることです。コマンドを選ぶと、表示される内容と返信の例を見られます。コマンドが失敗したときは、メッセージの最後にコードが付きます。一覧は<a href="errors.html">エラーコード</a>にあります。</p>
-        <section class="group"><h2>プレイヤー</h2><div class="cards"><a class="card" href="#/stats" data-search="stats a player&#x27;s stats card and mmr graph プレイヤーの統計カードとmmrグラフ mk8dx mkworld 12p game player season all_time last tier format against teammate"><b>/stats</b><span>プレイヤーの統計カードとMMRグラフ</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/compare" data-search="compare two players side by side 2人のプレイヤーを並べて比較 mk8dx mkworld 12p game player1 player2 season all_time last tier format"><b>/compare</b><span>2人のプレイヤーを並べて比較</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/partners" data-search="partners who a player scores best with プレイヤーが最も噛み合うパートナー mk8dx mkworld 12p game player season all_time min_tables order tier format"><b>/partners</b><span>プレイヤーが最も噛み合うパートナー</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/rivals" data-search="rivals who a player faces most, and how it goes よく当たる相手と、その相手との成績 mk8dx game player season all_time min_tables tier format"><b>/rivals</b><span>よく当たる相手と、その相手との成績</span></a><a class="card" href="#/tiers" data-search="tiers results in each tier tier別の成績 mk8dx mkworld 24p game player season all_time format"><b>/tiers</b><span>Tier別の成績</span><em>MK8DX</em> <em>MKWorld 24P</em> </a><a class="card" href="#/streak" data-search="streak streaks and recent mmr 連勝・連敗と最近のmmr mk8dx game player season"><b>/streak</b><span>連勝・連敗と最近のMMR</span></a><a class="card" href="#/when" data-search="when when a player usually plays プレイヤーがよくプレイする時間帯 mk8dx game player season all_time timezone"><b>/when</b><span>プレイヤーがよくプレイする時間帯</span></a></div></section><section class="group"><h2>Lounge</h2><div class="cards"><a class="card" href="#/leaderboard" data-search="leaderboard the lounge leaderboard loungeランキング mk8dx mkworld 12p mkworld 24p game season country search limit page"><b>/leaderboard</b><span>Loungeランキング</span><em>MK8DX</em> <em>MKWorld 12P</em> <em>MKWorld 24P</em> </a><a class="card" href="#/calctable" data-search="calctable the mmr change of a table tableの予想mmr変動 mk8dx mkworld 12p mkworld 24p table"><b>/calctable</b><span>Tableの予想MMR変動</span><em>MK8DX</em> <em>MKWorld 12P</em> <em>MKWorld 24P</em> </a><a class="card" href="#/calcroom" data-search="calcroom what each place gives in a live room 進行中のルームの順位別の予想結果 mk8dx mkworld 24p mode room team"><b>/calcroom</b><span>進行中のルームの順位別の予想結果</span><em>MK8DX</em> <em>MKWorld 24P</em> </a></div></section><section class="group"><h2>チームとボット</h2><div class="cards"><a class="card" href="#/clan" data-search="clan a team from the mkcentral registry mkcentralのチーム mk8dx mkworld game name"><b>/clan</b><span>MKCentralのチーム</span><em>MK8DX</em> <em>MKWorld</em> </a><a class="card" href="#/lang" data-search="lang english or japanese 英語または日本語 mk8dx language"><b>/lang</b><span>英語または日本語</span></a><a class="card" href="#/help" data-search="help every command and its settings すべてのコマンドと設定 mk8dx "><b>/help</b><span>すべてのコマンドと設定</span></a></div></section>
+        <section class="group"><h2>プレイヤー</h2><div class="cards"><a class="card" href="#/stats" data-search="stats a player&#x27;s stats card and mmr graph プレイヤーの統計カードとmmrグラフ mk8dx mkworld 12p game search season last tier format against teammate"><b>/stats</b><span>プレイヤーの統計カードとMMRグラフ</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/compare" data-search="compare two players side by side 2人のプレイヤーを並べて比較 mk8dx mkworld 12p game player1 player2 season last tier format"><b>/compare</b><span>2人のプレイヤーを並べて比較</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/partners" data-search="partners who a player scores best with プレイヤーが最も噛み合うパートナー mk8dx mkworld 12p game search season min_tables sort tier format"><b>/partners</b><span>プレイヤーが最も噛み合うパートナー</span><em>MK8DX</em> <em>MKWorld 12P</em> </a><a class="card" href="#/rivals" data-search="rivals who a player faces most, and how it goes よく当たる相手と、その相手との成績 mk8dx game search season min_events sort limit"><b>/rivals</b><span>よく当たる相手と、その相手との成績</span></a><a class="card" href="#/tiers" data-search="tiers results in each tier tier別の成績 mk8dx mkworld 24p game search season format last"><b>/tiers</b><span>Tier別の成績</span><em>MK8DX</em> <em>MKWorld 24P</em> </a><a class="card" href="#/topscores" data-search="topscores a player&#x27;s best scores, records in yellow 最高得点（記録は黄色） mk8dx game search season count tier format"><b>/topscores</b><span>最高得点（記録は黄色）</span></a><a class="card" href="#/streak" data-search="streak streaks and recent mmr 連勝・連敗と最近のmmr mk8dx game search season"><b>/streak</b><span>連勝・連敗と最近のMMR</span></a><a class="card" href="#/when" data-search="when when a player usually plays プレイヤーがよくプレイする時間帯 mk8dx game search season timezone"><b>/when</b><span>プレイヤーがよくプレイする時間帯</span></a></div></section><section class="group"><h2>Lounge</h2><div class="cards"><a class="card" href="#/leaderboard" data-search="leaderboard the lounge leaderboard loungeランキング mk8dx mkworld 12p mkworld 24p game season country search limit page"><b>/leaderboard</b><span>Loungeランキング</span><em>MK8DX</em> <em>MKWorld 12P</em> <em>MKWorld 24P</em> </a><a class="card" href="#/calctable" data-search="calctable the mmr change of a table tableの予想mmr変動 mk8dx mkworld 12p mkworld 24p table"><b>/calctable</b><span>Tableの予想MMR変動</span><em>MK8DX</em> <em>MKWorld 12P</em> <em>MKWorld 24P</em> </a><a class="card" href="#/calcroom" data-search="calcroom what each place gives in a live room 進行中のルームの順位別の予想結果 mk8dx mkworld 24p mode room team"><b>/calcroom</b><span>進行中のルームの順位別の予想結果</span><em>MK8DX</em> <em>MKWorld 24P</em> </a><a class="card" href="#/namehistory" data-search="namehistory who had a lounge name, and if it is free lounge名の過去の持ち主と、空いているか mk8dx name"><b>/namehistory</b><span>Lounge名の過去の持ち主と、空いているか</span></a></div></section><section class="group"><h2>チームとボット</h2><div class="cards"><a class="card" href="#/clan" data-search="clan a team from the mkcentral registry mkcentralのチーム mk8dx mkworld game name"><b>/clan</b><span>MKCentralのチーム</span><em>MK8DX</em> <em>MKWorld</em> </a><a class="card" href="#/lang" data-search="lang english or japanese 英語または日本語 mk8dx language"><b>/lang</b><span>英語または日本語</span></a><a class="card" href="#/help" data-search="help every command and its settings すべてのコマンドと設定 mk8dx "><b>/help</b><span>すべてのコマンドと設定</span></a></div></section>
       </section>
-      <article class="cmd" data-cmd="stats"><header class="head"><h2>/stats</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="stats" id="stats"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのLounge統計（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>last</li><li>tier</li><li>format</li><li>against</li><li>teammate</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/stats game: MK8DX player: Faria</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <img class="thumb" src="../assets/ranks/Sapphire.png" alt="Sapphire rank" width="64" height="64">
-            <p class="title">Faria - S16</p>
-            <p class="desc"><a href="https://lounge.mkcentral.com/mk8dx/PlayerDetails/82904" target="_blank" rel="noopener">Faria</a></p>
-            <dl class="fields">
-              <div class="field"><dt>ランク</dt><dd>199</dd></div>
-              <div class="field"><dt>MMR</dt><dd>10023</dd></div>
-              <div class="field"><dt>最高MMR</dt><dd>10132</dd></div>
-              <div class="field"><dt>勝率</dt><dd>56.5%</dd></div>
-              <div class="field"><dt>勝敗（直近10戦）</dt><dd>5 - 5</dd></div>
-              <div class="field"><dt>増減（直近10戦）</dt><dd>-53</dd></div>
-              <div class="field"><dt>平均得点</dt><dd>81.5</dd></div>
-              <div class="field"><dt>最高得点</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1127784" target="_blank" rel="noopener">108</a></dd></div>
-              <div class="field"><dt>パートナー平均</dt><dd>82.7</dd></div>
-              <div class="field"><dt>試合数</dt><dd>23</dd></div>
-              <div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1129948" target="_blank" rel="noopener">+286</a></dd></div>
-              <div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1126719" target="_blank" rel="noopener">-228</a></dd></div>
-            </dl>
-            <img class="pic" src="../assets/stats.png" alt="/stats game: MK8DX player: Faria" loading="lazy" width="700" height="425">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:50</p>
-          </div>
-        </div></div></div><div class="variant" data-variant="w12" data-cmd="stats" id="w12-stats"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのLounge統計（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>last</li><li>tier</li><li>format</li><li>against</li><li>teammate</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/stats game: MKWorld 12P player: Oxy</code>
-          </p>
-          <div class="embed" style="--bar: #9ccbd6">
-            <img class="thumb" src="../assets/ranks/Diamond.png" alt="Diamond rank" width="64" height="64">
-            <p class="title">Oxy - MKWorld 12P - S3</p>
-            <p class="desc"><a href="https://lounge.mkcentral.com/mkworld/PlayerDetails/40774" target="_blank" rel="noopener">Oxy</a></p>
-            <dl class="fields">
-              <div class="field"><dt>ランク</dt><dd>16</dd></div>
-              <div class="field"><dt>MMR</dt><dd>13084</dd></div>
-              <div class="field"><dt>最高MMR</dt><dd>13301</dd></div>
-              <div class="field"><dt>勝率</dt><dd>56.7%</dd></div>
-              <div class="field"><dt>勝敗（直近10戦）</dt><dd>9 - 1</dd></div>
-              <div class="field"><dt>増減（直近10戦）</dt><dd>+554</dd></div>
-              <div class="field"><dt>平均得点</dt><dd>89.7</dd></div>
-              <div class="field"><dt>最高得点</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1145229" target="_blank" rel="noopener">132</a></dd></div>
-              <div class="field"><dt>パートナー平均</dt><dd>82.0</dd></div>
-              <div class="field"><dt>試合数</dt><dd>644</dd></div>
-              <div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1112081" target="_blank" rel="noopener">+259</a></dd></div>
-              <div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1139855" target="_blank" rel="noopener">-426</a></dd></div>
-            </dl>
-            <img class="pic" src="../assets/w12_stats.png" alt="/stats game: MKWorld 12P player: Oxy" loading="lazy" width="700" height="425">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:55</p>
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><span></span><a href="#/compare">/compare &rarr;</a></nav></article><article class="cmd" data-cmd="compare"><header class="head"><h2>/compare</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="compare" id="compare"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">2人のLoungeプレイヤーを比較します（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player1</li><li>player2</li><li>season</li><li>all_time</li><li>last</li><li>tier</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/compare game: MK8DX player1: Faria player2: Adon all_time: True</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <img class="thumb" src="../assets/ranks/Sapphire.png" alt="Sapphire rank" width="64" height="64">
-            <p class="title">Faria vs Adon - 通算 (S4-S16)</p>
-            <dl class="fields">
-              <div class="field"><dt>ランク</dt><dd><b>#199</b> vs #946</dd></div>
-              <div class="field"><dt>MMR</dt><dd><b>10023</b> vs 7171</dd></div>
-              <div class="field"><dt>最高MMR</dt><dd><b>10132</b> vs 10116</dd></div>
-              <div class="field"><dt>試合数</dt><dd>182 vs <b>767</b></dd></div>
-              <div class="field"><dt>勝率</dt><dd><b>61.0%</b> vs 51.9%</dd></div>
-              <div class="field"><dt>平均得点</dt><dd>83.6 vs <b>85.1</b></dd></div>
-              <div class="field"><dt>パートナー平均</dt><dd><b>83.0</b> vs 80.9</dd></div>
-              <div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1129948" target="_blank" rel="noopener">+286</a> vs <b><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1116241" target="_blank" rel="noopener">+294</a></b></dd></div>
-              <div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1090157" target="_blank" rel="noopener">-288</a> vs <b><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/817648" target="_blank" rel="noopener">-245</a></b></dd></div>
-              <div class="field wide"><dt>直接対決</dt><dd>対戦相手として同じTableになったことはありません。</dd></div>
-              <div class="field wide"><dt>チームメイトとして</dt><dd>同じチームになったことはありません。</dd></div>
-            </dl>
-            <img class="pic" src="../assets/compare.png" alt="/compare game: MK8DX player1: Faria player2: Adon all_time: True" loading="lazy" width="700" height="425">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:51</p>
-          </div>
-        </div></div></div><div class="variant" data-variant="w12" data-cmd="compare" id="w12-compare"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">2人のLoungeプレイヤーを比較します（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player1</li><li>player2</li><li>season</li><li>all_time</li><li>last</li><li>tier</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/compare game: MKWorld 12P player1: Oxy player2: Kurumi</code>
-          </p>
-          <div class="embed" style="--bar: #9ccbd6">
-            <img class="thumb" src="../assets/ranks/Diamond.png" alt="Diamond rank" width="64" height="64">
-            <p class="title">Oxy vs Kurumi - MKWorld 12P - S3</p>
-            <dl class="fields">
-              <div class="field"><dt>ランク</dt><dd><b>#16</b> vs #103</dd></div>
-              <div class="field"><dt>MMR</dt><dd><b>13084</b> vs 10640</dd></div>
-              <div class="field"><dt>最高MMR</dt><dd><b>13301</b> vs 10718</dd></div>
-              <div class="field"><dt>試合数</dt><dd><b>643</b> vs 122</dd></div>
-              <div class="field"><dt>勝率</dt><dd><b>56.1%</b> vs 53.3%</dd></div>
-              <div class="field"><dt>勝敗（直近10戦）</dt><dd>9 - 1 vs 8 - 2</dd></div>
-              <div class="field"><dt>増減（直近10戦）</dt><dd>+554 vs <b>+647</b></dd></div>
-              <div class="field"><dt>平均得点</dt><dd><b>89.7</b> vs 80.2</dd></div>
-              <div class="field"><dt>平均（SQ除く）</dt><dd><b>89.6</b> vs 80.1</dd></div>
-              <div class="field"><dt>平均（直近10戦）</dt><dd><b>95.5</b> vs 85.0</dd></div>
-              <div class="field"><dt>パートナー平均</dt><dd>82.0 vs <b>88.8</b></dd></div>
-              <div class="field"><dt>パートナー（SQ除く）</dt><dd>80.0 vs <b>85.7</b></dd></div>
-              <div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1112081" target="_blank" rel="noopener">+259</a> vs <b><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1110697" target="_blank" rel="noopener">+264</a></b></dd></div>
-              <div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1139855" target="_blank" rel="noopener">-426</a> vs <b><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1106213" target="_blank" rel="noopener">-322</a></b></dd></div>
-              <div class="field wide"><dt>直接対決（47試合）</dt><dd>上位だった回数: <b>27</b> - <b>16</b> （4回同順位）<br>平均得点: 88.5 - 77.8<br>平均MMR変動: +10 - +3</dd></div>
-              <div class="field wide"><dt>チームメイトとして（1試合）</dt><dd>チーム勝利: <b>0</b> / 1<br>チーム平均順位: 5.0<br>平均得点: 74.0 - 66.0<br>平均MMR変動（各自）: -109</dd></div>
-            </dl>
-            <img class="pic" src="../assets/w12_compare.png" alt="/compare game: MKWorld 12P player1: Oxy player2: Kurumi" loading="lazy" width="700" height="425">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:56</p>
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/stats">&larr; /stats</a><a href="#/partners">/partners &rarr;</a></nav></article><article class="cmd" data-cmd="partners"><header class="head"><h2>/partners</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="partners" id="partners"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーが最も（または最も悪く）噛み合うパートナー。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>min_tables</li><li>order</li><li>tier</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/partners game: MK8DX player: Demon all_time: True format: 2v2 min_tables: 2</code>
-          </p>
-          <div class="embed" style="--bar: #d41c60">
-            <p class="title">Demon - パートナー</p>
-            <img class="pic" src="../assets/partners.png" alt="/partners game: MK8DX player: Demon all_time: True format: 2v2 min_tables: 2" loading="lazy" width="1100" height="718">
-          </div>
-        </div></div></div><div class="variant" data-variant="w12" data-cmd="partners" id="w12-partners"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーが最も（または最も悪く）噛み合うパートナー。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>min_tables</li><li>order</li><li>tier</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/partners game: MKWorld 12P player: Adon all_time: True min_tables: 5</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <p class="title">Adon - パートナー</p>
-            <img class="pic" src="../assets/w12_partners.png" alt="/partners game: MKWorld 12P player: Adon all_time: True min_tables: 5" loading="lazy" width="1100" height="618">
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/compare">&larr; /compare</a><a href="#/rivals">/rivals &rarr;</a></nav></article><article class="cmd" data-cmd="rivals"><header class="head"><h2>/rivals</h2></header><div class="variant" data-variant="mk8dx" data-cmd="rivals"><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーがよく当たる相手と、その相手との成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>min_tables</li><li>tier</li><li>format</li></ul></div><div class="reply">
-<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/rivals game: MK8DX player: Demon</code></p>
-<div class="embed" style="--bar: #d41c60">
-<p class="title">Demon - ライバル</p>
-<img class="pic" src="../assets/rivals.png" alt="/rivals game: MK8DX player: Demon" loading="lazy" width="1100" height="412">
-<p class="embed-footer">X1 by FSR - 2026-10-27 12:18:08</p>
+      <article class="cmd" data-cmd="stats"><header class="head"><h2>/stats</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="stats" id="stats"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのLounge統計（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>last</li><li>tier</li><li>format</li><li>against</li><li>teammate</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/stats game: MK8DX search: Faria</code></p>
+<div class="embed has-thumb" style="--bar: #286cd3">
+<img class="thumb" src="https://i.imgur.com/bXEfUSV.png" alt="" width="64" height="64">
+<p class="title">Faria - S16</p>
+<p class="desc"><a href="https://lounge.mkcentral.com/mk8dx/PlayerDetails/82904" target="_blank" rel="noopener">Faria</a></p>
+<dl class="fields"><div class="field"><dt>ランク</dt><dd>219</dd></div><div class="field"><dt>MMR</dt><dd>10023</dd></div><div class="field"><dt>最高MMR</dt><dd>10132</dd></div><div class="field"><dt>勝率</dt><dd>56.5%</dd></div><div class="field"><dt>勝敗（直近10戦）</dt><dd>5 - 5</dd></div><div class="field"><dt>増減（直近10戦）</dt><dd>-53</dd></div><div class="field"><dt>平均得点</dt><dd>81.5</dd></div><div class="field"><dt>最高得点</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1127784" target="_blank" rel="noopener">108</a></dd></div><div class="field"><dt>パートナー平均</dt><dd>82.7</dd></div><div class="field"><dt>試合数</dt><dd>23</dd></div><div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1129948" target="_blank" rel="noopener">+286</a></dd></div><div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1126719" target="_blank" rel="noopener">-228</a></dd></div></dl>
+<img class="pic" src="../assets/stats.png" alt="/stats game: MK8DX search: Faria" loading="lazy" width="700" height="425">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:50</p>
 </div>
-</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/partners">&larr; /partners</a><a href="#/tiers">/tiers &rarr;</a></nav></article><article class="cmd" data-cmd="tiers"><header class="head"><h2>/tiers</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="tiers" id="tiers"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのTier別の成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/tiers game: MK8DX player: Adon all_time: True</code>
-          </p>
-          <div class="embed" style="--bar: #f1c40f">
-            <p class="title">Adon - Tier別</p>
-            <img class="pic" src="../assets/tiers.png" alt="/tiers game: MK8DX player: Adon all_time: True" loading="lazy" width="1032" height="868">
-          </div>
-        </div></div></div><div class="variant" data-variant="w24" data-cmd="tiers" id="w24-tiers"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのTier別の成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>format</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/tiers game: MKWorld 24P player: AIYOU all_time: True</code>
-          </p>
-          <div class="embed" style="--bar: #3fabb8">
-            <p class="title">AIYOU - Tier別</p>
-            <img class="pic" src="../assets/w24_tiers.png" alt="/tiers game: MKWorld 24P player: AIYOU all_time: True" loading="lazy" width="1032" height="944">
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/rivals">&larr; /rivals</a><a href="#/streak">/streak &rarr;</a></nav></article><article class="cmd" data-cmd="streak"><header class="head"><h2>/streak</h2></header><div class="variant" data-variant="mk8dx" data-cmd="streak" id="streak"><div class="cmd-body"><div class="cmd-text"><p class="what">連勝・連敗と最近のMMR増減。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/streak game: MK8DX player: Inner Peace</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <p class="title">Inner Peace - 連勝・連敗</p>
-            <img class="pic" src="../assets/streak.png" alt="/streak game: MK8DX player: Inner Peace" loading="lazy" width="1100" height="691">
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/tiers">&larr; /tiers</a><a href="#/when">/when &rarr;</a></nav></article><article class="cmd" data-cmd="when"><header class="head"><h2>/when</h2></header><div class="variant" data-variant="mk8dx" data-cmd="when" id="when"><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーがよくプレイする時間帯のヒートマップ。</p><ul class="opts" aria-label="設定"><li>game</li><li>player</li><li>season</li><li>all_time</li><li>timezone</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/when game: MK8DX player: Yanfei all_time: True timezone: (UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi</code>
-          </p>
-          <div class="embed" style="--bar: #9ccbd6">
-            <p class="title">Yanfei - プレイ時間帯</p>
-            <img class="pic" src="../assets/when.png" alt="/when game: MK8DX player: Yanfei all_time: True timezone: (UTC+08:00) Beijing, Chongqing, Hong Kong, Urumqi" loading="lazy" width="1100" height="491">
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/streak">&larr; /streak</a><a href="#/leaderboard">/leaderboard &rarr;</a></nav></article><article class="cmd" data-cmd="leaderboard"><header class="head"><h2>/leaderboard</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="leaderboard" id="leaderboard"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/leaderboard game: MK8DX country: CA</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <p class="title">MK8DX ランキング</p>
-            <img class="pic" src="../assets/leaderboard.png" alt="/leaderboard game: MK8DX country: CA" loading="lazy" width="1100" height="722">
-          </div>
-        </div></div></div><div class="variant" data-variant="w12" data-cmd="leaderboard" id="w12-leaderboard"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/leaderboard game: MKWorld 12P country: US limit: 12 page: 3</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <p class="title">MKWorld 12P ランキング</p>
-            <img class="pic" src="../assets/w12_leaderboard.png" alt="/leaderboard game: MKWorld 12P country: US limit: 12 page: 3" loading="lazy" width="1100" height="598">
-          </div>
-        </div></div></div><div class="variant" data-variant="w24" data-cmd="leaderboard" id="w24-leaderboard"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/leaderboard game: MKWorld 24P country: US limit: 12 page: 2</code>
-          </p>
-          <div class="embed" style="--bar: #286cd3">
-            <p class="title">MKWorld 24P ランキング</p>
-            <img class="pic" src="../assets/w24_leaderboard.png" alt="/leaderboard game: MKWorld 24P country: US limit: 12 page: 2" loading="lazy" width="1100" height="598">
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/when">&larr; /when</a><a href="#/calctable">/calctable &rarr;</a></nav></article><article class="cmd" data-cmd="calctable"><header class="head"><h2>/calctable</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="calctable" id="calctable"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/calctable table: 1143609</code>
-          </p>
-          <div class="embed" style="--bar: #3fabb8">
-            <a class="title" href="https://lounge.mkcentral.com/TableDetails/1143609" target="_blank" rel="noopener">Table 1143609 - Tier BC - 2v2</a>
-            <img class="pic" src="../assets/calctable.png" alt="/calctable table: 1143609" loading="lazy" width="1100" height="840">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:52</p>
-          </div>
-        </div></div></div><div class="variant" data-variant="w12" data-cmd="calctable" id="w12-calctable"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/calctable table: 1145782</code>
-          </p>
-          <div class="embed" style="--bar: #3fabb8">
-            <a class="title" href="https://lounge.mkcentral.com/TableDetails/1145782" target="_blank" rel="noopener">Table 1145782 - Tier B - FFA</a>
-            <img class="pic" src="../assets/w12_calctable.png" alt="/calctable table: 1145782" loading="lazy" width="1100" height="840">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:54</p>
-          </div>
-        </div></div></div><div class="variant" data-variant="w24" data-cmd="calctable" id="w24-calctable"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/calctable table: 1130909</code>
-          </p>
-          <div class="embed" style="--bar: #5865f2">
-            <a class="title" href="https://lounge.mkcentral.com/TableDetails/1130909" target="_blank" rel="noopener">Table 1130909 - Tier SQ - 2v2</a>
-            <img class="pic" src="../assets/w24_calctable.png" alt="/calctable table: 1130909" loading="lazy" width="1100" height="1537">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:58</p>
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/leaderboard">&larr; /leaderboard</a><a href="#/calcroom">/calcroom &rarr;</a></nav></article><article class="cmd" data-cmd="calcroom"><header class="head"><h2>/calcroom</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="calcroom" id="calcroom"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">選んだモードで進行中のルームの予想MMR増減を表示します。</p><ul class="opts" aria-label="設定"><li>mode</li><li>room</li><li>team</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/calcroom mode: MK8DX room: 1 team: Faria</code>
-          </p>
-          <div class="embed" style="--bar: #3fabb8">
-            <p class="title">Licht/ninihini fanboy/Faria - 予想結果</p>
-            <img class="pic" src="../assets/calcroom.png" alt="/calcroom mode: MK8DX room: 1 team: Faria" loading="lazy" width="1100" height="840">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:49:53</p>
-          </div>
-        </div></div></div><div class="variant" data-variant="w24" data-cmd="calcroom" id="w24-calcroom"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">選んだモードで進行中のルームの予想MMR増減を表示します。</p><ul class="opts" aria-label="設定"><li>mode</li><li>room</li><li>team</li></ul></div><div class="reply">
-          <p class="used">
-            <img src="../assets/x1_icon.png" alt="" width="20" height="20">
-            <b>X1</b> <span class="app">APP</span>
-            <code>/calcroom mode: MKWorld 24P room: 1 team: Adon</code>
-          </p>
-          <div class="embed" style="--bar: #5865f2">
-            <p class="title">Adon/AIYOU - 予想結果</p>
-            <img class="pic" src="../assets/w24_calcroom.png" alt="/calcroom mode: MKWorld 24P room: 1 team: Adon" loading="lazy" width="1100" height="1537">
-            <p class="embed-footer">X1 by FSR - 2026-10-16 04:50:00</p>
-          </div>
-        </div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/calctable">&larr; /calctable</a><a href="#/clan">/clan &rarr;</a></nav></article><article class="cmd" data-cmd="clan"><header class="head"><h2>/clan</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="mkworld">MKWorld</button></div><div class="variant" data-variant="mk8dx" data-cmd="clan"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">MKCentralのロスター情報と、所属プレイヤーのLounge成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>name</li></ul></div><div class="reply">
+</div></div></div><div class="variant" data-variant="w12" data-cmd="stats" id="w12-stats"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのLounge統計（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>last</li><li>tier</li><li>format</li><li>against</li><li>teammate</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/stats game: MKWorld 12P search: Faria</code></p>
+<div class="embed has-thumb" style="--bar: #3fabb8">
+<img class="thumb" src="https://i.imgur.com/8v8IjHE.png" alt="" width="64" height="64">
+<p class="title">Faria - MKWorld 12P - S3</p>
+<p class="desc"><a href="https://lounge.mkcentral.com/mkworld/PlayerDetails/82904" target="_blank" rel="noopener">Faria</a></p>
+<dl class="fields"><div class="field"><dt>ランク</dt><dd>400</dd></div><div class="field"><dt>MMR</dt><dd>8392</dd></div><div class="field"><dt>最高MMR</dt><dd>9118</dd></div><div class="field"><dt>勝率</dt><dd>59.3%</dd></div><div class="field"><dt>勝敗（直近10戦）</dt><dd>1 - 9</dd></div><div class="field"><dt>増減（直近10戦）</dt><dd>-633</dd></div><div class="field"><dt>平均得点</dt><dd>83.2</dd></div><div class="field"><dt>最高得点</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1103778" target="_blank" rel="noopener">116</a></dd></div><div class="field"><dt>パートナー平均</dt><dd>83.8</dd></div><div class="field"><dt>試合数</dt><dd>86</dd></div><div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1124425" target="_blank" rel="noopener">+241</a></dd></div><div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1145310" target="_blank" rel="noopener">-256</a></dd></div></dl>
+<img class="pic" src="../assets/w12_stats.png" alt="/stats game: MKWorld 12P search: Faria" loading="lazy" width="690" height="425">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:58</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><span></span><a href="#/compare">/compare &rarr;</a></nav></article><article class="cmd" data-cmd="compare"><header class="head"><h2>/compare</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="compare" id="compare"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">2人のLoungeプレイヤーを比較します（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player1</li><li>player2</li><li>season</li><li>last</li><li>tier</li><li>format</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/compare game: MK8DX player1: Faria player2: Adon season: All time</code></p>
+<div class="embed has-thumb" style="--bar: #286cd3">
+<img class="thumb" src="https://i.imgur.com/bXEfUSV.png" alt="" width="64" height="64">
+<p class="title">Faria vs Adon - 通算 (S4-S16)</p>
+<dl class="fields"><div class="field"><dt>ランク</dt><dd><b>#219</b> vs #995</dd></div><div class="field"><dt>MMR</dt><dd><b>10023</b> vs 7171</dd></div><div class="field"><dt>最高MMR</dt><dd><b>10132</b> vs 10116</dd></div><div class="field"><dt>試合数</dt><dd>182 vs <b>767</b></dd></div><div class="field"><dt>勝率</dt><dd><b>61.0%</b> vs 51.9%</dd></div><div class="field"><dt>平均得点</dt><dd>83.6 vs <b>85.1</b></dd></div><div class="field"><dt>パートナー平均</dt><dd><b>83.0</b> vs 80.9</dd></div><div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1129948" target="_blank" rel="noopener">+286</a> vs <b><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1116241" target="_blank" rel="noopener">+294</a></b></dd></div><div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/1090157" target="_blank" rel="noopener">-288</a> vs <b><a href="https://lounge.mkcentral.com/mk8dx/TableDetails/817648" target="_blank" rel="noopener">-245</a></b></dd></div><div class="field wide"><dt>直接対決</dt><dd>対戦相手として同じTableになったことはありません。</dd></div><div class="field wide"><dt>チームメイトとして</dt><dd>同じチームになったことはありません。</dd></div></dl>
+<img class="pic" src="../assets/compare.png" alt="/compare game: MK8DX player1: Faria player2: Adon season: All time" loading="lazy" width="700" height="425">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:51</p>
+</div>
+</div></div></div><div class="variant" data-variant="w12" data-cmd="compare" id="w12-compare"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">2人のLoungeプレイヤーを比較します（MK8DXまたはMKWorld）。</p><ul class="opts" aria-label="設定"><li>game</li><li>player1</li><li>player2</li><li>season</li><li>last</li><li>tier</li><li>format</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/compare game: MKWorld 12P player1: Faria player2: Adon</code></p>
+<div class="embed has-thumb" style="--bar: #3fabb8">
+<img class="thumb" src="https://i.imgur.com/8v8IjHE.png" alt="" width="64" height="64">
+<p class="title">Faria vs Adon - MKWorld 12P - S3</p>
+<dl class="fields"><div class="field"><dt>ランク</dt><dd>#400 vs <b>#207</b></dd></div><div class="field"><dt>MMR</dt><dd>8392 vs <b>9637</b></dd></div><div class="field"><dt>最高MMR</dt><dd>9118 vs <b>9950</b></dd></div><div class="field"><dt>試合数</dt><dd>86 vs <b>120</b></dd></div><div class="field"><dt>勝率</dt><dd><b>59.3%</b> vs 49.2%</dd></div><div class="field"><dt>勝敗（直近10戦）</dt><dd>1 - 9 vs 5 - 5</dd></div><div class="field"><dt>増減（直近10戦）</dt><dd>-633 vs <b>+89</b></dd></div><div class="field"><dt>平均得点</dt><dd>83.2 vs <b>84.2</b></dd></div><div class="field"><dt>平均（SQ除く）</dt><dd><b>83.4</b> vs 82.6</dd></div><div class="field"><dt>平均（直近10戦）</dt><dd>72.1 vs <b>83.0</b></dd></div><div class="field"><dt>パートナー平均</dt><dd><b>83.8</b> vs 81.2</dd></div><div class="field"><dt>パートナー（SQ除く）</dt><dd><b>83.9</b> vs 82.6</dd></div><div class="field"><dt>最大増加</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1124425" target="_blank" rel="noopener">+241</a> vs <b><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1109528" target="_blank" rel="noopener">+261</a></b></dd></div><div class="field"><dt>最大減少</dt><dd><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1145310" target="_blank" rel="noopener">-256</a> vs <b><a href="https://lounge.mkcentral.com/mkworld/TableDetails/1109923" target="_blank" rel="noopener">-230</a></b></dd></div><div class="field wide"><dt>直接対決</dt><dd>対戦相手として同じTableになったことはありません。</dd></div><div class="field wide"><dt>チームメイトとして</dt><dd>同じチームになったことはありません。</dd></div></dl>
+<img class="pic" src="../assets/w12_compare.png" alt="/compare game: MKWorld 12P player1: Faria player2: Adon" loading="lazy" width="700" height="425">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:59</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/stats">&larr; /stats</a><a href="#/partners">/partners &rarr;</a></nav></article><article class="cmd" data-cmd="partners"><header class="head"><h2>/partners</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button></div><div class="variant" data-variant="mk8dx" data-cmd="partners" id="partners"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーが最も（または最も悪く）噛み合うパートナー。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>min_tables</li><li>sort</li><li>tier</li><li>format</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/partners game: MK8DX search: Faria season: All time</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - パートナー</p>
+<img class="pic" src="../assets/partners.png" alt="/partners game: MK8DX search: Faria season: All time" loading="lazy" width="2008" height="1096">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:52</p>
+</div>
+</div></div></div><div class="variant" data-variant="w12" data-cmd="partners" id="w12-partners"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーが最も（または最も悪く）噛み合うパートナー。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>min_tables</li><li>sort</li><li>tier</li><li>format</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/partners game: MKWorld 12P search: Faria</code></p>
+<div class="embed" style="--bar: #3fabb8">
+<p class="title">Faria - パートナー</p>
+<img class="pic" src="../assets/w12_partners.png" alt="/partners game: MKWorld 12P search: Faria" loading="lazy" width="2008" height="1096">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:00</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/compare">&larr; /compare</a><a href="#/rivals">/rivals &rarr;</a></nav></article><article class="cmd" data-cmd="rivals"><header class="head"><h2>/rivals</h2></header><div class="variant" data-variant="mk8dx" data-cmd="rivals"><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーがよく当たる相手と、その相手との成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>min_events</li><li>sort</li><li>limit</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/rivals game: MK8DX search: Faria season: All time</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - ライバル</p>
+<img class="pic" src="../assets/rivals.png" alt="/rivals game: MK8DX search: Faria season: All time" loading="lazy" width="2116" height="792">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:58</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/partners">&larr; /partners</a><a href="#/tiers">/tiers &rarr;</a></nav></article><article class="cmd" data-cmd="tiers"><header class="head"><h2>/tiers</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="tiers" id="tiers"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのTier別の成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>format</li><li>last</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/tiers game: MK8DX search: Faria season: All time</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - Tier別</p>
+<img class="pic" src="../assets/tiers.png" alt="/tiers game: MK8DX search: Faria season: All time" loading="lazy" width="1268" height="944">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:53</p>
+</div>
+</div></div></div><div class="variant" data-variant="w24" data-cmd="tiers" id="w24-tiers"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーのTier別の成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>format</li><li>last</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/tiers game: MKWorld 24P search: Adon season: All time</code></p>
+<div class="embed" style="--bar: #f1c40f">
+<p class="title">Adon - Tier別</p>
+<img class="pic" src="../assets/w24_tiers.png" alt="/tiers game: MKWorld 24P search: Adon season: All time" loading="lazy" width="1268" height="868">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:01</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/rivals">&larr; /rivals</a><a href="#/topscores">/topscores &rarr;</a></nav></article><article class="cmd" data-cmd="topscores"><header class="head"><h2>/topscores</h2></header><div class="variant" data-variant="mk8dx" data-cmd="topscores"><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーの最高得点（シーズンまたは全期間）。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>count</li><li>tier</li><li>format</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/topscores game: MK8DX search: Faria season: All time</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - 最高得点ランキング</p>
+<p class="desc">Yellow = on the Lounge records page.</p>
+<img class="pic" src="../assets/topscores.png" alt="/topscores game: MK8DX search: Faria season: All time" loading="lazy" width="1416" height="944">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:53</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/tiers">&larr; /tiers</a><a href="#/streak">/streak &rarr;</a></nav></article><article class="cmd" data-cmd="streak"><header class="head"><h2>/streak</h2></header><div class="variant" data-variant="mk8dx" data-cmd="streak" id="streak"><div class="cmd-body"><div class="cmd-text"><p class="what">連勝・連敗と最近のMMR増減。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/streak game: MK8DX search: Faria</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - 連勝・連敗</p>
+<img class="pic" src="../assets/streak.png" alt="/streak game: MK8DX search: Faria" loading="lazy" width="1420" height="892">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:53</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/topscores">&larr; /topscores</a><a href="#/when">/when &rarr;</a></nav></article><article class="cmd" data-cmd="when"><header class="head"><h2>/when</h2></header><div class="variant" data-variant="mk8dx" data-cmd="when" id="when"><div class="cmd-body"><div class="cmd-text"><p class="what">プレイヤーがよくプレイする時間帯のヒートマップ。</p><ul class="opts" aria-label="設定"><li>game</li><li>search</li><li>season</li><li>timezone</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/when game: MK8DX search: Faria</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">Faria - プレイ時間帯</p>
+<img class="pic" src="../assets/when.png" alt="/when game: MK8DX search: Faria" loading="lazy" width="1564" height="698">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:54</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/streak">&larr; /streak</a><a href="#/leaderboard">/leaderboard &rarr;</a></nav></article><article class="cmd" data-cmd="leaderboard"><header class="head"><h2>/leaderboard</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="leaderboard" id="leaderboard"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/leaderboard game: MK8DX</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">MK8DX ランキング</p>
+<img class="pic" src="../assets/leaderboard.png" alt="/leaderboard game: MK8DX" loading="lazy" width="1928" height="1324">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:54</p>
+</div>
+</div></div></div><div class="variant" data-variant="w12" data-cmd="leaderboard" id="w12-leaderboard"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/leaderboard game: MKWorld 12P</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">MKWorld 12P ランキング</p>
+<img class="pic" src="../assets/w12_leaderboard.png" alt="/leaderboard game: MKWorld 12P" loading="lazy" width="1928" height="1324">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:00</p>
+</div>
+</div></div></div><div class="variant" data-variant="w24" data-cmd="leaderboard" id="w24-leaderboard"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeランキング（国や名前で絞り込めます）。</p><ul class="opts" aria-label="設定"><li>game</li><li>season</li><li>country</li><li>search</li><li>limit</li><li>page</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/leaderboard game: MKWorld 24P</code></p>
+<div class="embed" style="--bar: #286cd3">
+<p class="title">MKWorld 24P ランキング</p>
+<img class="pic" src="../assets/w24_leaderboard.png" alt="/leaderboard game: MKWorld 24P" loading="lazy" width="1928" height="1324">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:01</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/when">&larr; /when</a><a href="#/calctable">/calctable &rarr;</a></nav></article><article class="cmd" data-cmd="calctable"><header class="head"><h2>/calctable</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w12">MKWorld 12P</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="calctable" id="calctable"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/calctable table: 1130778</code></p>
+<div class="embed" style="--bar: #3fabb8">
+<a class="title" href="https://lounge.mkcentral.com/TableDetails/1130778" target="_blank" rel="noopener">Table 1130778 - Tier C - 3v3</a>
+<img class="pic" src="../assets/calctable.png" alt="/calctable table: 1130778" loading="lazy" width="1440" height="1100">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:56:54</p>
+</div>
+</div></div></div><div class="variant" data-variant="w12" data-cmd="calctable" id="w12-calctable"><p class="vlabel">MKWorld 12P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/calctable table: 1148645</code></p>
+<div class="embed" style="--bar: #3fabb8">
+<a class="title" href="https://lounge.mkcentral.com/TableDetails/1148645" target="_blank" rel="noopener">Table 1148645 - Tier B - 2v2</a>
+<img class="pic" src="../assets/w12_calctable.png" alt="/calctable table: 1148645" loading="lazy" width="1440" height="1100">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:00</p>
+</div>
+</div></div></div><div class="variant" data-variant="w24" data-cmd="calctable" id="w24-calctable"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">Tableの結果から予想MMR変動を計算します。</p><ul class="opts" aria-label="設定"><li>table</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/calctable table: 1130909</code></p>
+<div class="embed" style="--bar: #5865f2">
+<a class="title" href="https://lounge.mkcentral.com/TableDetails/1130909" target="_blank" rel="noopener">Table 1130909 - Tier SQ - 2v2</a>
+<img class="pic" src="../assets/w24_calctable.png" alt="/calctable table: 1130909" loading="lazy" width="1440" height="2012">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:01</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/leaderboard">&larr; /leaderboard</a><a href="#/calcroom">/calcroom &rarr;</a></nav></article><article class="cmd" data-cmd="calcroom"><header class="head"><h2>/calcroom</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="w24">MKWorld 24P</button></div><div class="variant" data-variant="mk8dx" data-cmd="calcroom" id="calcroom"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">選んだモードで進行中のルームの予想MMR増減を表示します。</p><ul class="opts" aria-label="設定"><li>mode</li><li>room</li><li>team</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/calcroom mode: MK8DX room: 2 team: takanashi nagi</code></p>
+<div class="embed" style="--bar: #7d8396">
+<p class="title">takanashi nagi - 予想結果</p>
+<img class="pic" src="../assets/calcroom.png" alt="/calcroom mode: MK8DX room: 2 team: takanashi nagi" loading="lazy" width="1440" height="1100">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:18</p>
+</div>
+</div></div></div><div class="variant" data-variant="w24" data-cmd="calcroom" id="w24-calcroom"><p class="vlabel">MKWorld 24P</p><div class="cmd-body"><div class="cmd-text"><p class="what">選んだモードで進行中のルームの予想MMR増減を表示します。</p><ul class="opts" aria-label="設定"><li>mode</li><li>room</li><li>team</li></ul></div><div class="reply">
+<p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/calcroom mode: MKWorld 24P room: 1 team: L1am</code></p>
+<div class="embed" style="--bar: #9ccbd6">
+<p class="title">L1am - 予想結果</p>
+<img class="pic" src="../assets/w24_calcroom.png" alt="/calcroom mode: MKWorld 24P room: 1 team: L1am" loading="lazy" width="1440" height="2012">
+<p class="embed-footer">X1 by FSR - 2026-12-02 14:57:20</p>
+</div>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/calctable">&larr; /calctable</a><a href="#/namehistory">/namehistory &rarr;</a></nav></article><article class="cmd" data-cmd="namehistory"><header class="head"><h2>/namehistory</h2></header><div class="variant" data-variant="mk8dx" data-cmd="namehistory"><div class="cmd-body"><div class="cmd-text"><p class="what">Loungeの名前を使っていた人と、その名前が空いているかを表示します。</p><ul class="opts" aria-label="設定"><li>name</li></ul></div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/calcroom">&larr; /calcroom</a><a href="#/clan">/clan &rarr;</a></nav></article><article class="cmd" data-cmd="clan"><header class="head"><h2>/clan</h2></header><div class="seg" role="tablist" aria-label="ゲーム"><button type="button" role="tab" data-v="mk8dx">MK8DX</button><button type="button" role="tab" data-v="mkworld">MKWorld</button></div><div class="variant" data-variant="mk8dx" data-cmd="clan"><p class="vlabel">MK8DX</p><div class="cmd-body"><div class="cmd-text"><p class="what">MKCentralのロスター情報と、所属プレイヤーのLounge成績。</p><ul class="opts" aria-label="設定"><li>game</li><li>name</li></ul></div><div class="reply">
 <p class="used"><img src="../assets/x1_icon.png" alt="" width="20" height="20"> <b>X1</b> <span class="app">APP</span> <code>/clan game: MK8DX (150cc) name: CaughtIn4k</code></p>
 <div class="embed has-thumb" style="--bar: #1c4c5c">
 <img class="thumb logo" src="../assets/clan_logo.png" alt="" width="200" height="167">
@@ -318,7 +209,7 @@
 <img class="pic" src="../assets/w_clan.png" alt="/clan game: MKWorld name: Clarity" loading="lazy" width="1100" height="555">
 <p class="embed-footer">X1 by FSR - 2026-10-27 12:18:13</p>
 </div>
-</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/calcroom">&larr; /calcroom</a><a href="#/lang">/lang &rarr;</a></nav></article><article class="cmd" data-cmd="lang"><header class="head"><h2>/lang</h2></header><div class="variant" data-variant="mk8dx" data-cmd="lang"><div class="cmd-body"><div class="cmd-text"><p class="what">X1が応答する言語を選びます。</p><ul class="opts" aria-label="設定"><li>language</li></ul></div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/clan">&larr; /clan</a><a href="#/help">/help &rarr;</a></nav></article><article class="cmd" data-cmd="help"><header class="head"><h2>/help</h2></header><div class="variant" data-variant="mk8dx" data-cmd="help"><div class="cmd-body"><div class="cmd-text"><p class="what">すべてのコマンドと使い方を表示します。</p></div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/lang">&larr; /lang</a><span></span></nav></article>
+</div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/namehistory">&larr; /namehistory</a><a href="#/lang">/lang &rarr;</a></nav></article><article class="cmd" data-cmd="lang"><header class="head"><h2>/lang</h2></header><div class="variant" data-variant="mk8dx" data-cmd="lang"><div class="cmd-body"><div class="cmd-text"><p class="what">X1が応答する言語を選びます。</p><ul class="opts" aria-label="設定"><li>language</li></ul></div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/clan">&larr; /clan</a><a href="#/help">/help &rarr;</a></nav></article><article class="cmd" data-cmd="help"><header class="head"><h2>/help</h2></header><div class="variant" data-variant="mk8dx" data-cmd="help"><div class="cmd-body"><div class="cmd-text"><p class="what">すべてのコマンドと使い方を表示します。</p></div></div></div><nav class="pager" aria-label="ほかのコマンド"><a href="#/lang">&larr; /lang</a><span></span></nav></article>
       <footer class="site-footer"><p>データはMKCentral Loungeによるものです。X1はFentstreet Research &amp; Developmentのコミュニティプロジェクトです。</p></footer>
     </main>
   </div>

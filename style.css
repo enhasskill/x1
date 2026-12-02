@@ -344,6 +344,3 @@ table.errs { width: 100%; border-collapse: separate; border-spacing: 0 2px; font
   .top { padding-top: 4px; padding-bottom: 4px; }
   .brand small { display: none; }
 }
-
-/* the banner at the top of the commands page (the same picture as the bot's Discord banner) */
-.hero { display: block; width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: cover; margin: 0 0 22px; border-radius: 10px; }
